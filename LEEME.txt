@@ -1,0 +1,16 @@
+SMART SECURITY — PROTOTIPO 0.1
+
+Contenido:
+- index.html: pantalla principal.
+- styles.css: diseño visual.
+- app.js: interacción de demostración.
+- manifest.webmanifest: configuración de aplicación web instalable.
+- sw.js: soporte básico de funcionamiento sin conexión.
+
+PUBLICACIÓN:
+Subí todos estos archivos al directorio principal (raíz) del repositorio GitHub.
+Después, en Settings > Pages, elegí Deploy from a branch, seleccioná la rama principal y la carpeta /(root), y guardá.
+
+LIMITACIONES IMPORTANTES:
+Este prototipo es solo una demostración de interfaz. No tiene cuentas reales, servidor, GPS, biometría ni comunicación con dispositivos físicos. Los datos de prueba se pierden al recargar la página.
+No controla el encendido, no inmoviliza ni apaga vehículos. Cualquier futura integración física debe diseñarse y validarse por profesionales habilitados, sin afectar la seguridad durante la circulación.
